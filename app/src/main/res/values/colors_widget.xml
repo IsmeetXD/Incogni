@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="turbo_widget_background">#F4EFF4</color>
+    <color name="turbo_widget_text">#1C1B1F</color>
+    <color name="turbo_widget_subtext">#49454F</color>
+    <color name="turbo_widget_button_bg">#0F5459</color>
+    <color name="turbo_widget_button_text">#FFFFFF</color>
+    <color name="incogni_splash_bg">#0B1F24</color>
+</resources>
